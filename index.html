@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>गुजरात रोजगार - अक्टूबर 2025 सरकारी नौकरी अपडेट</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #1a5276;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #f5f5f5;
+            --dark: #333;
+            --gujarat-green: #2ecc71;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary), #0d3b5c);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            margin-left: 10px;
+        }
+        
+        .logo-icon {
+            font-size: 2rem;
+        }
+        
+        .user-actions a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 0.9rem;
+            background: rgba(255,255,255,0.2);
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        nav ul li {
+            margin-right: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 5px 0;
+            transition: all 0.3s;
+        }
+        
+        nav ul li a:hover {
+            border-bottom: 2px solid white;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(26, 82, 118, 0.9)), url('https://images.unsplash.com/photo-1589994965851-a8f479c573a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        
+        .update-badge {
+            background-color: var(--gujarat-green);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        
+        .search-box {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+        }
+        
+        .search-box input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            font-size: 1rem;
+        }
+        
+        .search-box button {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 0 20px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 3rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--primary);
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+            margin: 10px auto;
+        }
+        
+        /* Jobs Grid */
+        .jobs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 3rem;
+        }
+        
+        .job-card {
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--gujarat-green);
+        }
+        
+        .job-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .job-header {
+            background-color: var(--secondary);
+            color: white;
+            padding: 15px;
+        }
+        
+        .job-header h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .job-body {
+            padding: 15px;
+        }
+        
+        .job-details {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .job-details span {
+            color: var(--dark);
+        }
+        
+        .apply-btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .apply-btn:hover {
+            background-color: #c0392b;
+        }
+        
+        /* Categories */
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 3rem;
+        }
+        
+        .category-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        
+        .category-card:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .category-card i {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+        
+        .category-card:hover i {
+            color: white;
+        }
+        
+        /* Exam Calendar */
+        .exam-calendar {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .calendar-table th, .calendar-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .calendar-table th {
+            background-color: var(--light);
+            color: var(--primary);
+        }
+        
+        .calendar-table tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        /* Preparation Section */
+        .preparation-resources {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .resource-card {
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .resource-img {
+            height: 150px;
+            background-color: var(--secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        
+        .resource-body {
+            padding: 15px;
+        }
+        
+        .resource-body h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        
+        /* Gujarat Jobs Highlight */
+        .gujarat-highlight {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border-left: 5px solid var(--gujarat-green);
+        }
+        
+        .gujarat-highlight h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .gujarat-highlight h3:before {
+            content: "📍";
+            margin-right: 10px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary);
+            font-size: 1.2rem;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-section ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 1rem;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-top {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .user-actions {
+                margin-top: 10px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 10px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .search-box {
+                flex-direction: column;
+            }
+            
+            .search-box input {
+                border-radius: 4px;
+                margin-bottom: 10px;
+            }
+            
+            .search-box button {
+                border-radius: 4px;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">📝</div>
+                    <h1>गुजरात रोजगार</h1>
+                </div>
+                <div class="user-actions">
+                    <a href="#">लॉगिन</a>
+                    <a href="#">रजिस्टर</a>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">होम</a></li>
+                    <li><a href="#">गुजरात नौकरियाँ</a></li>
+                    <li><a href="#">परीक्षा कैलेंडर</a></li>
+                    <li><a href="#">तैयारी</a></li>
+                    <li><a href="#">परिणाम</a></li>
+                    <li><a href="#">सिलेबस</a></li>
+                    <li><a href="#">संपर्क</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="update-badge">अक्टूबर 2025 अपडेट</div>
+            <h2>गुजरात की नवीनतम सरकारी नौकरियाँ</h2>
+            <p>10 अक्टूबर 2025 के बाद जारी हुई सभी गुजरात सरकारी नौकरियों की जानकारी</p>
+            <div class="search-box">
+                <input type="text" placeholder="गुजरात नौकरी, परीक्षा या विभाग खोजें...">
+                <button>खोजें</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content container">
+        <!-- Gujarat Jobs Highlight -->
+        <div class="gujarat-highlight">
+            <h3>गुजरात सरकारी नौकरी हाइलाइट्स - अक्टूबर 2025</h3>
+            <p>10 अक्टूबर 2025 के बाद गुजरात सरकार द्वारा जारी की गई सभी नई नौकरियों की सूची। इन पदों के लिए आवेदन प्रक्रिया शुरू हो चुकी है या जल्द ही शुरू होगी।</p>
+        </div>
+
+        <!-- Latest Jobs Section -->
+        <section>
+            <h2 class="section-title">अक्टूबर 2025 के बाद की नवीनतम गुजरात नौकरियाँ</h2>
+            <div class="jobs-grid">
+                <!-- Job Card 1 -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>GPSC क्लास 1-2 अधिकारी</h3>
+                        <p>गुजरात लोक सेवा आयोग</p>
+                    </div>
+                    <div class="job-body">
+                        <div class="job-details">
+                            <span>पदों की संख्या:</span>
+                            <span>250</span>
+                        </div>
+                        <div class="job-details">
+                            <span>आवेदन तिथि:</span>
+                            <span>15-30 अक्टूबर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>परीक्षा तिथि:</span>
+                            <span>दिसम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>योग्यता:</span>
+                            <span>स्नातक</span>
+                        </div>
+                        <button class="apply-btn">आवेदन करें</button>
+                    </div>
+                </div>
+                
+                <!-- Job Card 2 -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>गुजरात पुलिस सब-इंस्पेक्टर</h3>
+                        <p>गुजरात पुलिस विभाग</p>
+                    </div>
+                    <div class="job-body">
+                        <div class="job-details">
+                            <span>पदों की संख्या:</span>
+                            <span>1200</span>
+                        </div>
+                        <div class="job-details">
+                            <span>आवेदन तिथि:</span>
+                            <span>18 अक्टूबर - 10 नवम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>परीक्षा तिथि:</span>
+                            <span>जनवरी 2026</span>
+                        </div>
+                        <div class="job-details">
+                            <span>योग्यता:</span>
+                            <span>स्नातक</span>
+                        </div>
+                        <button class="apply-btn">आवेदन करें</button>
+                    </div>
+                </div>
+                
+                <!-- Job Card 3 -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>गुजरात सचिवालय क्लर्क</h3>
+                        <p>गुजरात सरकार</p>
+                    </div>
+                    <div class="job-body">
+                        <div class="job-details">
+                            <span>पदों की संख्या:</span>
+                            <span>850</span>
+                        </div>
+                        <div class="job-details">
+                            <span>आवेदन तिथि:</span>
+                            <span>20 अक्टूबर - 15 नवम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>परीक्षा तिथि:</span>
+                            <span>दिसम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>योग्यता:</span>
+                            <span>स्नातक + कंप्यूटर ज्ञान</span>
+                        </div>
+                        <button class="apply-btn">आवेदन करें</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>गुजरात शिक्षक भर्ती (TET)</h3>
+                        <p>गुजरात शिक्षा विभाग</p>
+                    </div>
+                    <div class="job-body">
+                        <div class="job-details">
+                            <span>पदों की संख्या:</span>
+                            <span>5000</span>
+                        </div>
+                        <div class="job-details">
+                            <span>आवेदन तिथि:</span>
+                            <span>25 अक्टूबर - 20 नवम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>परीक्षा तिथि:</span>
+                            <span>जनवरी 2026</span>
+                        </div>
+                        <div class="job-details">
+                            <span>योग्यता:</span>
+                            <span>बी.एड + TET</span>
+                        </div>
+                        <button class="apply-btn">आवेदन करें</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 5 -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>गुजरात नगर निगम स्वास्थ्य कर्मचारी</h3>
+                        <p>नगर प्रशासन विभाग</p>
+                    </div>
+                    <div class="job-body">
+                        <div class="job-details">
+                            <span>पदों की संख्या:</span>
+                            <span>700</span>
+                        </div>
+                        <div class="job-details">
+                            <span>आवेदन तिथि:</span>
+                            <span>22 अक्टूबर - 18 नवम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>परीक्षा तिथि:</span>
+                            <span>दिसम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>योग्यता:</span>
+                            <span>12वीं + पैरामेडिकल</span>
+                        </div>
+                        <button class="apply-btn">आवेदन करें</button>
+                    </div>
+                </div>
+
+                <!-- Job Card 6 -->
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>गुजरात वन विभाग गार्ड</h3>
+                        <p>गुजरात वन विभाग</p>
+                    </div>
+                    <div class="job-body">
+                        <div class="job-details">
+                            <span>पदों की संख्या:</span>
+                            <span>300</span>
+                        </div>
+                        <div class="job-details">
+                            <span>आवेदन तिथि:</span>
+                            <span>28 अक्टूबर - 25 नवम्बर 2025</span>
+                        </div>
+                        <div class="job-details">
+                            <span>परीक्षा तिथि:</span>
+                            <span>जनवरी 2026</span>
+                        </div>
+                        <div class="job-details">
+                            <span>योग्यता:</span>
+                            <span>12वीं</span>
+                        </div>
+                        <button class="apply-btn">आवेदन करें</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section>
+            <h2 class="section-title">गुजरात नौकरी श्रेणियाँ</h2>
+            <div class="categories">
+                <div class="category-card">
+                    <div>🏛️</div>
+                    <h3>GPSC</h3>
+                </div>
+                <div class="category-card">
+                    <div>👮</div>
+                    <h3>पुलिस</h3>
+                </div>
+                <div class="category-card">
+                    <div>👨‍🏫</div>
+                    <h3>शिक्षक</h3>
+                </div>
+                <div class="category-card">
+                    <div>🏥</div>
+                    <h3>स्वास्थ्य</h3>
+                </div>
+                <div class="category-card">
+                    <div>🏦</div>
+                    <h3>बैंकिंग</h3>
+                </div>
+                <div class="category-card">
+                    <div>🚂</div>
+                    <h3>रेलवे</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exam Calendar Section -->
+        <section>
+            <h2 class="section-title">गुजरात परीक्षा कैलेंडर 2025-26</h2>
+            <div class="exam-calendar">
+                <table class="calendar-table">
+                    <thead>
+                        <tr>
+                            <th>परीक्षा का नाम</th>
+                            <th>आवेदन तिथि</th>
+                            <th>परीक्षा तिथि</th>
+                            <th>विभाग</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>GPSC क्लास 1-2</td>
+                            <td>15-30 अक्टूबर 2025</td>
+                            <td>दिसम्बर 2025</td>
+                            <td>GPSC</td>
+                        </tr>
+                        <tr>
+                            <td>गुजरात पुलिस SI</td>
+                            <td>18 अक्टूबर - 10 नवम्बर 2025</td>
+                            <td>जनवरी 2026</td>
+                            <td>गुजरात पुलिस</td>
+                        </tr>
+                        <tr>
+                            <td>गुजरात TET</td>
+                            <td>25 अक्टूबर - 20 नवम्बर 2025</td>
+                            <td>जनवरी 2026</td>
+                            <td>शिक्षा विभाग</td>
+                        </tr>
+                        <tr>
+                            <td>गुजरात क्लर्क</td>
+                            <td>20 अक्टूबर - 15 नवम्बर 2025</td>
+                            <td>दिसम्बर 2025</td>
+                            <td>सचिवालय</td>
+                        </tr>
+                        <tr>
+                            <td>वन विभाग भर्ती</td>
+                            <td>28 अक्टूबर - 25 नवम्बर 2025</td>
+                            <td>जनवरी 2026</td>
+                            <td>वन विभाग</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Preparation Resources Section -->
+        <section>
+            <h2 class="section-title">गुजरात परीक्षा तैयारी</h2>
+            <div class="preparation-resources">
+                <div class="resource-card">
+                    <div class="resource-img">📚</div>
+                    <div class="resource-body">
+                        <h3>GPSC पिछले वर्ष के प्रश्न पत्र</h3>
+                        <p>GPSC परीक्षाओं के पिछले 10 वर्षों के प्रश्न पत्र</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-img">📖</div>
+                    <div class="resource-body">
+                        <h3>गुजरात जीके और करंट अफेयर्स</h3>
+                        <p>गुजरात विशेष सामान्य ज्ञान और करंट अफेयर्स</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-img">📝</div>
+                    <div class="resource-body">
+                        <h3>मॉक टेस्ट सीरीज</h3>
+                        <p>गुजरात परीक्षाओं के लिए निःशुल्क मॉक टेस्ट</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-img">🎥</div>
+                    <div class="resource-body">
+                        <h3>गुजराती में वीडियो क्लासेस</h3>
+                        <p>गुजराती माध्यम में विषय विशेषज्ञों द्वारा क्लासेस</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>गुजरात रोजगार के बारे में</h3>
+                    <p>गुजरात रोजगार गुजरात की सबसे विश्वसनीय सरकारी नौकरी वेबसाइट है जो उम्मीदवारों को नवीनतम नौकरी अधिसूचनाओं, परीक्षा तिथियों और तैयारी सामग्री प्रदान करती है।</p>
+                </div>
+                <div class="footer-section">
+                    <h3>गुजरात सरकारी लिंक</h3>
+                    <ul>
+                        <li><a href="#">GPSC आधिकारिक वेबसाइट</a></li>
+                        <li><a href="#">गुजरात पुलिस भर्ती</a></li>
+                        <li><a href="#">गुजरात शिक्षा विभाग</a></li>
+                        <li><a href="#">गुजरात स्वास्थ्य विभाग</a></li>
+                        <li><a href="#">ओजास वेबसाइट</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>लोकप्रिय गुजरात नौकरियाँ</h3>
+                    <ul>
+                        <li><a href="#">GPSC क्लास 1-2</a></li>
+                        <li><a href="#">गुजरात पुलिस SI</a></li>
+                        <li><a href="#">तलाटी मंत्री</a></li>
+                        <li><a href="#">ग्राम सेवक</a></li>
+                        <li><a href="#">गुजरात क्लर्क</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>संपर्क करें</h3>
+                    <ul>
+                        <li>ईमेल: contact@gujaratrojgar.com</li>
+                        <li>फोन: +91-79-26581234</li>
+                        <li>व्हाट्सएप: +91-9876543210</li>
+                        <li>पता: गांधीनगर, गुजरात</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 गुजरात रोजगार - सभी अधिकार सुरक्षित | अंतिम अपडेट: 15 अक्टूबर 2025</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
